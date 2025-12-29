@@ -1,0 +1,30 @@
+/* Hide Shorts elements with CSS for instant removal */
+
+/* Shorts shelf on homepage */
+ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* Shorts tab in sidebar */
+a[href="/shorts"],
+a[title="Shorts"],
+ytd-guide-entry-renderer:has(a[href="/shorts"]),
+ytd-mini-guide-entry-renderer:has(a[href="/shorts"]) {
+  display: none !important;
+}
+
+/* Shorts button in mobile/tablet navigation */
+[tab-identifier="FEshorts"] {
+  display: none !important;
+}
+
+/* Individual Shorts videos */
+ytd-reel-item-renderer,
+a[href*="/shorts/"]:not([href*="show_shorts"]) {
+  display: none !important;
+}
+
+/* Shorts shelf renderer */
+ytd-rich-shelf-renderer:has([title*="Shorts"]) {
+  display: none !important;
+}

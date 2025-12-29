@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Shorts Remover",
+  "version": "1.0",
+  "description": "Removes YouTube Shorts from the YouTube interface to help you stay focused",
+  "permissions": [],
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
